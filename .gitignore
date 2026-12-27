@@ -1,0 +1,11 @@
+.agent/
+.agents/
+.cursor/
+AGENTS.md
+docs/IT-WHITELIST.md
+
+telemetry.db
+server.log*
+debug-*.log
+debug-*.txt
+pytest_*.txt
